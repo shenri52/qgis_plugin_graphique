@@ -61,7 +61,7 @@ Le fichier `requirements-dev.txt` conserve des outils de développement, dont py
 
 ### Publication d'une version
 
-Mettez à jour `version` et `changelog` dans `qgis_plugin_graphique/metadata.txt), puis publiez une GitHub Release dont le tag correspond à la version (par exemple `1.2.0` ou `v1.2.0`). Le workflow **Build QGIS Plugin ZIP**, déclenché à la publication d'une release, crée `qgis_plugin_graphique.zip` à partir du dossier du plugin et l'ajoute aux fichiers de la release.
+Mettez à jour `version` et `changelog` dans `qgis_plugin_graphique/metadata.txt`, puis publiez une GitHub Release dont le tag correspond à la version (par exemple `1.2.0` ou `v1.2.0`). Le workflow **Build QGIS Plugin ZIP**, déclenché à la publication d'une release, crée `qgis_plugin_graphique.zip` à partir du dossier du plugin et l'ajoute aux fichiers de la release.
 
 ### Historique des versions
 
